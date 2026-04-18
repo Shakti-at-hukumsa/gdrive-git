@@ -1,0 +1,34 @@
+# GDrive-Git Ignore File
+# Works like .gitignore — add folder names or file patterns
+# Just write the name, no path needed!
+#
+# ─── Folder names (ignored at ANY depth) ──────────────────
+node_modules
+.git
+__pycache__
+dist
+build
+.cache
+.next
+.nuxt
+venv
+env
+.venv
+
+# ─── File extensions ───────────────────────────────────────
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.pyc
+*.class
+*.o
+*.exe
+
+# ─── OS files ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Add your own below ────────────────────────────────────

@@ -1,0 +1,24 @@
+{
+  "name": "gdrive-git",
+  "version": "1.0.0",
+  "description": "Git-like version control backed by Google Drive with auto-sync",
+  "main": "gdrive-sync.js",
+  "bin": {
+    "gdrive-git": "./gdrive-sync.js"
+  },
+  "scripts": {
+    "sync": "node gdrive-sync.js sync",
+    "status": "node gdrive-sync.js status",
+    "log": "node gdrive-sync.js log",
+    "setup": "node gdrive-sync.js setup",
+    "schedule": "node gdrive-sync.js schedule"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": ["google-drive", "backup", "sync", "version-control", "git"],
+  "license": "MIT"
+}
